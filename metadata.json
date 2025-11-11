@@ -1,0 +1,5 @@
+{
+  "name": "PIN Code UI",
+  "description": "A 4-digit PIN code entry interface, designed to closely replicate a modern mobile passcode screen with clean aesthetics and smooth animations for user feedback.",
+  "requestFramePermissions": []
+}
